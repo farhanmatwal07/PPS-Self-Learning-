@@ -10,7 +10,7 @@ Welcome to my repository for the Programming Through Problem Solving (PPS) cours
 - Branch / Department: CSE  F.Y.B tech
 - Division: A
 - Academic Year: 2026-2027
-- GitHub: 
+- GitHub: https://github.com/farhanmatwal07/PPS-Self-Learning-.git
 
 📁 Repository Structure
 PPS-Self-Learning/
